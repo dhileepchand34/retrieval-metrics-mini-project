@@ -23,3 +23,7 @@ Run with `node eval.js`. No dependencies or database are needed.
 Semantic search performs better overall on both MRR and Recall@10, finding a relevant answer for all ten queries. Keyword search wins on the Redis versus Memcached and SQL versus NoSQL comparisons, which contain distinctive technical terms. Semantic search wins on the other eight queries, including stale cache data, adding semantic search, slow indexes, ACID guarantees, schema changes, interrupted background jobs, write throughput and growing Redis memory. Many of these express symptoms or goals rather than exact document terminology. A team should retain keyword search as a complementary signal because combining the two approaches could improve retrieval for both exact terms and paraphrases.
 
 The table was calculated from the supplied ranked-result fixtures; it is not a live database benchmark.
+
+## Verification
+
+The supplied fixtures contain ten queries. A hit means at least one relevant ID appears in the first ten results; misses contribute zero to MRR.
